@@ -1,8 +1,4 @@
-"""Etiquetas de identificação - aplicação Streamlit.
-Interface HTML original incorporada para preservar os modelos e recursos.
-Execução: streamlit run app.py
-Dependências: pip install streamlit
-"""
+
 import base64
 import zlib
 import streamlit as st
